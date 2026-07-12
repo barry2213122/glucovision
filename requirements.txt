@@ -1,0 +1,6 @@
+streamlit>=1.49
+pandas
+numpy
+plotly
+reportlab
+pyarrow<25
